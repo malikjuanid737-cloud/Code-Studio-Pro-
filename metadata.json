@@ -1,0 +1,6 @@
+{
+  "name": "Code Studio Pro Academy",
+  "description": "Professional Course Selling Platform with interactive courses, real purchase flow structure, client-side database connectivity and a premium developer academy theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
